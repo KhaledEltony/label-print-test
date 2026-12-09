@@ -111,6 +111,120 @@ input:focus{outline:none;border-color:#22c55e}
     </div>
     <div id="list"></div>
   </div>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طباعة ليبلات المخازن - نسخة تجريبية</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#0b1220;color:#e5e7eb;-webkit-text-size-adjust:100%}
+.app{max-width:620px;margin:0 auto;padding:0 0 40px}
+h1{font-size:24px;margin:0 0 6px;text-align:center;color:#fff}
+.demo{background:#fef08a;color:#7c2d12;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;font-size:14px;font-weight:800;text-align:center;margin:0 12px 14px}
+.sub{text-align:center;font-size:14px;color:#94a3b8;margin:0 12px 14px}
+.land{padding:22px 14px 10px;display:flex;flex-direction:column;gap:12px}
+.big{font-family:inherit;font-size:24px;font-weight:800;padding:20px 22px;border:0;border-radius:18px;color:#fff;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;text-align:right;cursor:pointer;width:100%}
+.big svg{flex:none}
+.bt{display:flex;flex-direction:column;align-items:flex-start;font-size:24px}
+.bt small{font-size:13px;opacity:.85;font-weight:400}
+.FGb{background:#2563eb}.RMb{background:#d97706}.PKGb{background:#7c3aed}
+.ins2{margin:4px 12px;padding:14px;border-radius:14px;border:1px solid #334155;background:#16203a;color:#94a3b8;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer;width:calc(100% - 24px);text-align:center}
+.credit{text-align:center;font-size:13px;color:#64748b;margin-top:14px;direction:ltr;letter-spacing:.5px}
+.ver{text-align:center;font-size:12px;color:#475569;margin-top:4px}
+.top{position:sticky;top:0;padding:12px;background:#0b1220;z-index:3;border-bottom:1px solid #1e293b}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.ttl{font-size:20px;font-weight:800;color:#fff}
+.bk{font-family:inherit;font-size:17px;font-weight:800;padding:10px 16px;border:0;border-radius:12px;background:#22c55e;color:#04210f;cursor:pointer}
+input{width:100%;font-size:18px;padding:13px;border-radius:12px;border:2px solid #334155;background:#16203a;color:#fff;font-family:inherit}
+input:focus{outline:none;border-color:#22c55e}
+.cnt{font-size:13px;margin-top:8px;color:#94a3b8}
+.card{margin:10px 12px;padding:14px;border-radius:16px;background:#16203a;cursor:pointer;border:1px solid #1e293b}
+.card:active{background:#1e2a4a}
+.code{font-size:20px;font-weight:900;color:#fff;direction:ltr;text-align:right}
+.d{font-size:17px;font-weight:700;line-height:1.4;color:#cbd5e1;margin:4px 0 8px;white-space:normal;overflow-wrap:anywhere}
+.rowb{display:flex;justify-content:flex-start;align-items:baseline;gap:8px}
+.q{font-size:30px;font-weight:900;color:#4ade80;line-height:1;direction:ltr}
+.u{font-size:14px;color:#94a3b8;margin-inline-start:6px}
+.e{text-align:center;padding:30px;color:#94a3b8;font-size:16px}
+.em{padding:16px;margin:12px;border-radius:14px;background:#2a2410;border:1px solid #a16207;color:#fde68a;font-size:16px;line-height:1.8}
+.set{padding:0 12px}
+.fld{margin:12px 0}
+.fld label{display:block;font-size:14px;font-weight:700;color:#94a3b8;margin-bottom:6px}
+.hint2{font-size:13px;color:#64748b;margin-top:6px;line-height:1.6}
+.calc{margin:14px 0;padding:14px;border-radius:14px;background:#16203a;border:1px solid #334155;font-size:17px;line-height:1.9}
+.calc b{color:#4ade80;font-size:22px}
+.calc .warn{color:#fbbf24}
+.go{display:block;width:calc(100% - 24px);margin:16px 12px 0;padding:17px;border:0;border-radius:14px;background:#22c55e;color:#04210f;font-family:inherit;font-size:19px;font-weight:800;cursor:pointer}
+.go:disabled{background:#334155;color:#64748b}
+.pvbox{padding:0 10px 96px}
+.prev{background:#cfd5de;border-radius:12px;padding:8px;overflow:hidden;position:relative;min-height:120px}
+#sheetWrap{transform-origin:top left;zoom:1}
+.page{width:210mm;min-height:297mm;background:#fff;padding:8mm;display:grid;align-content:start;gap:4mm;box-shadow:0 2px 8px #0004;margin:0 auto 10px;--pad:6mm;--lc:54pt;--ld:26pt;--lq:100pt;--lu:22pt;--lb:13pt}
+.page.c2{grid-template-columns:repeat(2,1fr)}
+.page.p6{--pad:4mm;--lc:40pt;--ld:19pt;--lq:70pt;--lu:16pt;--lb:11pt}
+.lbl{background:#fff;color:#000;border:0.3mm dashed #999;padding:var(--pad);display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;overflow:hidden}
+.lcw,.lqw,.lbw{width:100%;overflow:hidden;text-align:center}
+.lbl .lc{display:inline-block;white-space:nowrap;font-size:var(--lc);font-weight:900;direction:ltr;line-height:1;letter-spacing:0.5pt}
+.lbl .ld{font-size:var(--ld);font-weight:700;line-height:1.25;overflow-wrap:anywhere;max-height:40%}
+.lbl .lq{display:inline-block;white-space:nowrap;font-size:var(--lq);font-weight:900;line-height:0.95;direction:ltr}
+.lbl .lq span{font-size:var(--lu);font-weight:700;direction:rtl;margin-inline-start:3mm}
+.lbl .lb{display:inline-block;white-space:nowrap;font-size:var(--lb);color:#333;line-height:1.4}
+.lbl .lb b{font-weight:900}
+.printbtn{display:block;width:calc(100% - 20px);margin:14px 10px 0;padding:18px;border:0;border-radius:14px;background:#2563eb;color:#fff;font-family:inherit;font-size:19px;font-weight:800;cursor:pointer;position:sticky;bottom:10px;box-shadow:0 3px 12px #0006}
+.hint{padding:12px 14px 0;font-size:14px;color:#94a3b8;line-height:1.8;text-align:center}
+.szrow{display:flex;gap:8px;margin:12px 0}
+.sz{flex:1;padding:12px 8px;border-radius:12px;border:2px solid #334155;background:#16203a;color:#94a3b8;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;text-align:center}
+.sz.on{border-color:#22c55e;background:#0f2a1a;color:#4ade80}
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff;color:#000}
+  .app{max-width:none;padding:0}
+  #land,#app,#setup{display:none!important}
+  #pv{display:block!important}
+  #pv .top,#pv .printbtn,#pv .hint{display:none!important}
+  .pvbox{padding:0}
+  .prev{background:none;padding:0;overflow:visible;border-radius:0}
+  #sheetWrap{transform:none!important;zoom:1!important}
+  .page{box-shadow:none;margin:0;break-after:page;page-break-after:always;min-height:0;height:297mm}
+  .page:last-child{break-after:auto;page-break-after:auto}
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <div id="land" class="land">
+    <h1>طباعة ليبلات المخازن</h1>
+    <div class="demo">نسخة تجريبية — البيانات وهمية، مش أرصدة حقيقية</div>
+    <p class="sub">اختار الصنف، حدد ستاندرد الباليت، واطبع الليبلات</p>
+    <button class="big FGb" onclick="pick('FG')">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M6 16 24 7l18 9v20L24 45 6 36z"/><path d="M6 16l18 9 18-9M24 25v20"/></svg>
+      <span class="bt">منتج تام<small>FG</small></span>
+    </button>
+    <button class="big RMb" onclick="pick('RM')">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 44V14"/><path d="M24 14c-5-1-7-5-7-9 5 1 7 4 7 9zM24 14c5-1 7-5 7-9-5 1-7 4-7 9z"/><path d="M24 26c-5-1-8-4-8-8 5 0 8 3 8 8zM24 26c5-1 8-4 8-8-5 0-8 3-8 8z"/><path d="M24 38c-5-1-8-4-8-8 5 0 8 3 8 8zM24 38c5-1 8-4 8-8-5 0-8 3-8 8z"/></svg>
+      <span class="bt">مواد خام<small>ING / FLV</small></span>
+    </button>
+    <button class="big PKGb" onclick="pick('PKG')">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><rect x="6" y="14" width="36" height="28" rx="3"/><path d="M6 14l6-8h24l6 8M19 14v9h10v-9"/></svg>
+      <span class="bt">تعبئة وتغليف<small>PKG</small></span>
+    </button>
+    <button class="ins2" onclick="manual()">✎ ليبل لصنف بدون كود (كتابة يدوية)</button>
+    <div class="credit">Design by Khaled Eltony</div>
+    <div class="ver">نسخة تجريبية 0.2</div>
+  </div>
+
+  <div id="app" style="display:none">
+    <div class="top">
+      <div class="bar"><span id="ttl" class="ttl"></span><button class="bk" onclick="back()">→ رجوع</button></div>
+      <input id="q" type="search" placeholder="ابحث بالكود أو الاسم" autocomplete="off">
+      <div id="cnt" class="cnt"></div>
+    </div>
+    <div id="list"></div>
+  </div>
 
   <div id="setup" style="display:none">
     <div class="top">
@@ -125,8 +239,8 @@ input:focus{outline:none;border-color:#22c55e}
         <div class="hint2">عدد الليبلات = الرصيد ÷ ستاندرد الباليت</div>
       </div>
       <div class="szrow">
-        <button class="sz on" id="sz12" onclick="setSize(12)">12 ليبل في الورقة</button>
-        <button class="sz" id="sz8" onclick="setSize(8)">8 ليبلات أكبر</button>
+        <button class="sz on" id="sz4" onclick="setSize(4)">4 ليبلات في الورقة</button>
+        <button class="sz" id="sz6" onclick="setSize(6)">6 ليبلات أصغر</button>
       </div>
       <div class="calc" id="calc"></div>
     </div>
@@ -173,7 +287,7 @@ var D=[
 ["PKG007","ورق تغليف مقاوم للدهون",1200,"كجم"]
 ];
 var NM={FG:"منتج تام",RM:"مواد خام",PKG:"تعبئة وتغليف"};
-var tab=null,size=12,cur=null,pagesData=[];
+var tab=null,size=4,cur=null,pagesData=[];
 function sec(c){c=String(c||"").toUpperCase();if(c.indexOf("FG")===0)return "FG";if(c.indexOf("PKG")===0)return "PKG";return "RM";}
 var AR=function(s){return String(s||"").toLowerCase().replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[ؤ]/g,"و").replace(/[ئ]/g,"ي");};
 function fmt(n){return Number(n).toLocaleString("en-US",{maximumFractionDigits:2});}
@@ -219,7 +333,7 @@ function backSetup(){
   else{document.getElementById("land").style.display="flex";}
   window.scrollTo(0,0);
 }
-function setSize(n){size=n;document.getElementById("sz12").className="sz"+(n===12?" on":"");document.getElementById("sz8").className="sz"+(n===8?" on":"");if(document.getElementById("pv").style.display==="block"){buildSheet();}}
+function setSize(n){size=n;document.getElementById("sz4").className="sz"+(n===4?" on":"");document.getElementById("sz6").className="sz"+(n===6?" on":"");if(document.getElementById("pv").style.display==="block"){buildSheet();}}
 function readVals(){
   return {
     code:document.getElementById("fCode").value.trim(),
@@ -243,16 +357,15 @@ function calc(){
   if(p.err){el.innerHTML='<span class="warn">'+esc(p.err)+'</span>';btn.disabled=true;return;}
   btn.disabled=false;
   var t='عدد الليبلات: <b>'+p.n+'</b><br><span dir="ltr" style="display:inline-block;font-size:15px;color:#94a3b8">'+fmt(v.bal)+' &divide; '+fmt(v.std)+' = '+p.n+'</span>'+(p.rem>0?'<br><span style="font-size:14px;color:#fbbf24">آخر ليبل فيه '+fmt(p.rem)+' '+esc(v.unit||'')+' بس</span>':'');
-  var per=size===12?12:8;
-  t+='<br><span style="font-size:14px;color:#94a3b8">'+Math.ceil(p.n/per)+' ورقة A4</span>';
+  t+='<br><span style="font-size:14px;color:#94a3b8">'+Math.ceil(p.n/size)+' ورقة A4</span>';
   el.innerHTML=t;
 }
 function labelHTML(v,qty,idx,total){
   var h='<div class="lbl">';
-  h+= v.code?'<div class="lc">'+esc(v.code)+'</div>':'<div class="lc">&nbsp;</div>';
-  h+= '<div class="ld">'+esc(v.desc||"")+'</div>';
-  h+= '<div class="lq">'+fmt(qty)+(v.unit?' <span>'+esc(v.unit)+'</span>':'')+'</div>';
-  h+= '<div class="lb">رصيد الصنف: <b>'+fmt(v.bal)+'</b>'+(v.unit?' '+esc(v.unit):'')+' · ليبل '+idx+' من '+total+'</div>';
+  h+= v.code?'<div class="lcw"><div class="lc">'+esc(v.code)+'</div></div>':'<div class="lcw"><div class="lc">&nbsp;</div></div>';
+  h+= '<div class="ld">'+esc(v.desc||"").replace(/\s*[×xX]\s*(?=[0-9])/g,"&nbsp;×&nbsp;").replace(/(\d)\s+(?=[\u0600-\u06FF])/g,"$1&nbsp;")+'</div>';
+  h+= '<div class="lqw"><div class="lq">'+fmt(qty)+(v.unit?' <span>'+esc(v.unit)+'</span>':'')+'</div></div>';
+  h+= '<div class="lbw"><div class="lb">رصيد الصنف: <b>'+fmt(v.bal)+'</b>'+(v.unit?' '+esc(v.unit):'')+' · ليبل '+idx+' من '+total+'</div></div>';
   h+='</div>';
   return h;
 }
@@ -261,14 +374,14 @@ function buildSheet(){
   if(p.err){calc();return;}
   try{localStorage.setItem("lbl_std",String(v.std));}catch(e){}
   cur={code:v.code,desc:v.desc,bal:v.bal,unit:v.unit,std:v.std};
-  var per=size===12?12:8,rows=size===12?6:4;
+  var per=size,rows=Math.ceil(size/2);
   var out=[],i;
   for(i=0;i<p.full;i++)out.push(v.std);
   if(p.rem>0)out.push(p.rem);
   var pageCount=Math.ceil(out.length/per);
   var html="";
   for(var pg=0;pg<pageCount;pg++){
-    html+='<div class="page c2" style="grid-template-rows:repeat('+rows+',1fr)">';
+    html+='<div class="page c2 '+(size===6?"p6":"p4")+'" style="grid-template-rows:repeat('+rows+',1fr)">';
     for(var k=0;k<per;k++){
       var j=pg*per+k;
       if(j<out.length)html+=labelHTML(v,out[j],j+1,out.length);
@@ -280,7 +393,17 @@ function buildSheet(){
   document.getElementById("pvInfo").textContent=out.length+' ليبل · '+pageCount+' ورقة A4';
   document.getElementById("setup").style.display="none";
   document.getElementById("pv").style.display="block";
-  fit();window.scrollTo(0,0);
+  fit();fitText(".lq");fitText(".lc");fitText(".lb");window.scrollTo(0,0);
+}
+function fitText(sel){
+  document.querySelectorAll("#pages "+sel).forEach(function(el){
+    var wrap=el.parentElement;
+    var fs=parseFloat(getComputedStyle(el).fontSize);
+    var guard=0;
+    while(el.offsetWidth>wrap.clientWidth&&fs>8&&guard++<60){
+      fs=fs*0.95;el.style.fontSize=fs+"px";
+    }
+  });
 }
 function fit(){
   var prev=document.getElementById("prev"),wrap=document.getElementById("sheetWrap");
